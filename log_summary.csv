@@ -1,0 +1,7 @@
+Log Level,Count
+CRITICAL,120
+INFO,128
+ERROR,118
+
+Top 3 Error Messages,Count
+Worker (pid:N) was sent SIGKILL! Perhaps out of memory?,118
